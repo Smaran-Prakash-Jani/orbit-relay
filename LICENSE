@@ -1,21 +1,25 @@
-MIT License
+Copyright (c) 2026 Smaran Prakash Jani. All rights reserved.
 
-Copyright (c) 2026 Orbit Relay contributors
+This repository and everything in it (source code, designs, text, images and
+other files) belongs to Smaran Prakash Jani, except for the third-party parts
+described below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+You may view this code and use the live website or app the way it is offered
+to the public.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Without written permission from the owner, you may NOT:
+  - copy, reproduce or reuse this code, design or content, in whole or in part;
+  - change it or make works based on it;
+  - publish, distribute, host, sublicense or sell it, or any changed version;
+  - use it to train or improve machine learning models.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+GitHub's Terms of Service let GitHub users view and fork public repositories
+on GitHub. That gives no right to use this code anywhere else.
+
+Third-party parts: libraries, fonts, icons, models and other components made
+by others keep their own licenses. Nothing in this file changes those licenses.
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE OWNER IS
+NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM ITS USE.
+
+For permission, contact the owner at https://github.com/Smaran-Prakash-Jani

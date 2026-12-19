@@ -5,7 +5,7 @@
   "description": "Local Linux repair and support companion",
   "productName": "Orbit Relay",
   "author": "Orbit Relay contributors",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://github.com/Smaran-Prakash-Jani/orbit-relay",
   "desktopName": "io.github.Smaran_Prakash_Jani.orbit-relay.desktop",
   "main": "desktop/main.cjs",
